@@ -221,3 +221,43 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Simulation datasets
+/data/
+
+# Generated experimental outputs
+/outputs/
+/public_notebook_outputs/
+
+# Trained model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.joblib
+*.pkl
+
+# Numerical data caches
+*.npy
+*.npz
+
+# Private notebooks
+*private*.ipynb
+
+# LaTeX compilation files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.out
+*.toc
+*.lof
+*.lot
+*.bcf
+*.run.xml
+
+# Operating system files
+.DS_Store
+Thumbs.db
