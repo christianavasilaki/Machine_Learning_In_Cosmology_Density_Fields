@@ -172,3 +172,12 @@ Extending the current point estimation approach to probabilistic inference would
 3. Lazanu, A. (2021). [Extracting cosmological parameters from N-body simulations using machine learning techniques](https://doi.org/10.1088/1475-7516/2021/09/039).
 
 4. Verde, L. (2008). [A practical guide to Basic Statistical Techniques for Data Analysis in Cosmology](https://arxiv.org/abs/0712.3028).
+
+## License
+
+The original code in this repository is licensed under the
+[MIT License](LICENSE).
+
+The report is not covered by this licence.
+The Quijote simulation data remain subject to their
+original terms of use.
